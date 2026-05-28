@@ -1,0 +1,10 @@
+{
+  "name": "@pakakas/tail",
+  "version": "1.0.0",
+  "description": "Output the last part of files",
+  "main": "tail.ts",
+  "bin": {
+    "tail": "tail.ts"
+  },
+  "license": "ISC"
+}
